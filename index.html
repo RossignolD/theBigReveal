@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Big Reveal</title>
+    <script src="magic.js"></script>
+  </head>
+  <body>
+    <h1>The results will appear here!</h1>
+    <form id="search-form">
+      <div class="search-row">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="No. of points on the table"
+          onkeyup="calculate()"
+        />
+      </div>
+    </form>
+    <div id="Penny">
+      <h2>The 1-point token was originally taken by</h2>
+      <p id="playerPenny"></p>
+    </div>
+    <div id="Nickel">
+      <h2>The 5-point token was originally taken by</h2>
+      <p id="playerNickel"></p>
+    </div>
+    <div id="Dime">
+      <h2>The 10-point token was originally taken by</h2>
+      <p id="playerDime"></p>
+    </div>
+    <div id="Quarter">
+      <h2>The 25-point token was originally taken by</h2>
+      <p id="playerQuarter"></p>
+    </div>
+  </body>
+</html>
