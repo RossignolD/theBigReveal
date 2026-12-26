@@ -1,7 +1,12 @@
 function calculate() {
-  let input = document.getElementById("search-input").value;
+  for (const id of ["playerPenny", "playerNickel", "playerDime", "playerQuarter"]) {
+    document.getElementById(id).innerText = "";
+  }
+
+  const input = Number(document.getElementById("search-input").value);
+  if (!Number.isSafeInteger(input) || input <= 0) return;
   let penny = input % 5;
-  let dime = input % 4;
+  let dime = input % 4 || 4;
   let nickel = (Math.floor(input / 5) + 3 * dime) % 5;
   let playerArray = [];
   let fullArray = ["A", "B", "C", "D"];
