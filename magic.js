@@ -15,7 +15,7 @@ function calculate() {
   } else if (penny == 3) {
     document.getElementById("playerPenny").innerText = "Player B";
     playerArray.push("B");
-  } else {
+  } else if (penny == 4) {
     document.getElementById("playerPenny").innerText = "Player A";
     playerArray.push("A");
   }
@@ -29,7 +29,7 @@ function calculate() {
   } else if (dime == 3) {
     document.getElementById("playerDime").innerText = "Player B";
     playerArray.push("B");
-  } else {
+  } else if (dime == 4) {
     document.getElementById("playerDime").innerText = "Player A";
     playerArray.push("A");
   }
@@ -43,7 +43,7 @@ function calculate() {
   } else if (nickel == 3) {
     document.getElementById("playerNickel").innerText = "Player B";
     playerArray.push("B");
-  } else {
+  } else if (nickel == 4) {
     document.getElementById("playerNickel").innerText = "Player A";
     playerArray.push("A");
   }
